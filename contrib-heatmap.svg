@@ -183,7 +183,7 @@
     <rect x="160" y="55" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.096s" fill="freeze" />
     </rect>
-    <rect x="160" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
+    <rect x="160" y="70" width="12" height="12" rx="3" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.108s" fill="freeze" />
     </rect>
     <rect x="160" y="85" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -204,7 +204,7 @@
     <rect x="175" y="55" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.108s" fill="freeze" />
     </rect>
-    <rect x="175" y="70" width="12" height="12" rx="3" fill="#0e4429" opacity="0">
+    <rect x="175" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.12s" fill="freeze" />
     </rect>
     <rect x="175" y="85" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -963,7 +963,7 @@
     <rect x="715" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.552s" fill="freeze" />
     </rect>
-    <rect x="715" y="85" width="12" height="12" rx="3" fill="#161b22" opacity="0">
+    <rect x="715" y="85" width="12" height="12" rx="3" fill="#006d32" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.564s" fill="freeze" />
     </rect>
     <rect x="715" y="100" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -981,10 +981,10 @@
     <rect x="730" y="55" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.552s" fill="freeze" />
     </rect>
-    <rect x="730" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
+    <rect x="730" y="70" width="12" height="12" rx="3" fill="#0e4429" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.564s" fill="freeze" />
     </rect>
-    <rect x="730" y="85" width="12" height="12" rx="3" fill="#006d32" opacity="0">
+    <rect x="730" y="85" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.576s" fill="freeze" />
     </rect>
     <rect x="730" y="100" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -1002,7 +1002,7 @@
     <rect x="745" y="55" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.564s" fill="freeze" />
     </rect>
-    <rect x="745" y="70" width="12" height="12" rx="3" fill="#0e4429" opacity="0">
+    <rect x="745" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.576s" fill="freeze" />
     </rect>
     <rect x="745" y="85" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -1032,7 +1032,7 @@
     <rect x="760" y="100" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.612s" fill="freeze" />
     </rect>
-    <rect x="760" y="115" width="12" height="12" rx="3" fill="#161b22" opacity="0">
+    <rect x="760" y="115" width="12" height="12" rx="3" fill="#39d353" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.624s" fill="freeze" />
     </rect>
     <rect x="760" y="130" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -1053,7 +1053,7 @@
     <rect x="775" y="100" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.624s" fill="freeze" />
     </rect>
-    <rect x="775" y="115" width="12" height="12" rx="3" fill="#39d353" opacity="0">
+    <rect x="775" y="115" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.636s" fill="freeze" />
     </rect>
     <rect x="775" y="130" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -1083,7 +1083,7 @@
     <rect x="790" y="145" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.672s" fill="freeze" />
     </rect>
-    <rect x="805" y="55" width="12" height="12" rx="3" fill="#161b22" opacity="0">
+    <rect x="805" y="55" width="12" height="12" rx="3" fill="#26a641" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.612s" fill="freeze" />
     </rect>
     <rect x="805" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
@@ -1104,26 +1104,8 @@
     <rect x="805" y="145" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.684s" fill="freeze" />
     </rect>
-    <rect x="820" y="55" width="12" height="12" rx="3" fill="#26a641" opacity="0">
+    <rect x="820" y="55" width="12" height="12" rx="3" fill="#161b22" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.624s" fill="freeze" />
-    </rect>
-    <rect x="820" y="70" width="12" height="12" rx="3" fill="#161b22" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.636s" fill="freeze" />
-    </rect>
-    <rect x="820" y="85" width="12" height="12" rx="3" fill="#161b22" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.648s" fill="freeze" />
-    </rect>
-    <rect x="820" y="100" width="12" height="12" rx="3" fill="#161b22" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.66s" fill="freeze" />
-    </rect>
-    <rect x="820" y="115" width="12" height="12" rx="3" fill="#161b22" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.672s" fill="freeze" />
-    </rect>
-    <rect x="820" y="130" width="12" height="12" rx="3" fill="#161b22" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.684s" fill="freeze" />
-    </rect>
-    <rect x="820" y="145" width="12" height="12" rx="3" fill="#161b22" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.696s" fill="freeze" />
     </rect>
   </g>
   <text x="40" y="188" class="lbl">Less</text>
